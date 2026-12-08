@@ -1,2 +1,1 @@
-# My DevOps Journey
-Phase 1 complete: DevOps basics, networking, Linux
+I'm working in a stemzglobal company
